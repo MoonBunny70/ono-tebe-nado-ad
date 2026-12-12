@@ -3,7 +3,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 24px 96px;
+  padding: 92px 50px 96px;
 }
 
 .header__menu {
@@ -26,7 +26,7 @@
 }
 
 .header__link {
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .header__link_active {
@@ -162,7 +162,7 @@
 
 .lots__card-list-item {
   width: 334px;
-  min-height: 563px;
+  min-height: 596px;
 }
 
 .card-link {
@@ -285,7 +285,7 @@
 
 .footer__menu-link {
   font-size: 18px;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .footer__menu-link_active {
@@ -309,4 +309,12 @@
   display: block;
   width: 100%;
   height: 100%;
+}
+
+.letter-spacing-extended {
+  letter-spacing: 60px;
+}
+
+.no-letter-spacing {
+  letter-spacing: 0;
 }
